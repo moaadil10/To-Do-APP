@@ -1,0 +1,88 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0 50px;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px;
+    background-color: #0078d4;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    button:hover {
+        background-color: #005fa3;
+    }
+
+#msg {
+    color: #d93025;
+    font-size: 14px;
+}
+
+#posts {
+    width: 400px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+    #posts div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #f0f4f8;
+        padding: 10px 15px;
+        margin-bottom: 10px;
+        border-radius: 6px;
+        transition: background-color 0.3s ease;
+    }
+
+        #posts div:hover {
+            background-color: #e2e8f0;
+        }
+
+.options {
+    display: flex;
+    gap: 15px;
+}
+
+i {
+    cursor: pointer;
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+    i:hover {
+        color: #0078d4;
+    }
